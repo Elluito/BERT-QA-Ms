@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Models & checkpoints
+checkpoints/
+outputs/
+*.bin
+*.pt
+*.pth
+
+# Datasets (download via script)
+data/squad/
+
+# Notebooks
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Environment
+.env
+*.env
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+logs/
+*.log
+runs/
+
+# Predictions
+predictions.json
+na_prob.json
